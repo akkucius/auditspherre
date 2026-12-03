@@ -14,7 +14,6 @@ export const organizationSchema = {
       description: SITE_DESCRIPTION,
       slogan: SITE_TAGLINE,
       email: CONTACT.email,
-      telephone: "+91-80191-022440",
       address: {
         "@type": "PostalAddress",
         streetAddress: CONTACT.street,

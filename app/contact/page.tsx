@@ -36,10 +36,6 @@ export default function ContactPage() {
                 <a className="val" href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>
               </div>
               <div className="item">
-                <span className="label">Phone</span>
-                <a className="val" href={CONTACT.phoneHref}>{CONTACT.phone}</a>
-              </div>
-              <div className="item">
                 <span className="label">Office</span>
                 <address style={{ fontStyle: "normal", fontSize: 17, lineHeight: 1.55 }}>{CONTACT.address}</address>
                 <a href={CONTACT.mapsUrl} target="_blank" rel="noopener noreferrer" style={{ fontSize: 15, fontWeight: 600, color: "var(--ink)", paddingTop: 6 }}>

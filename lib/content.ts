@@ -1,8 +1,6 @@
 export const CONTACT = {
   persons: "Archana Akul / Mukesh Akul",
-  email: "archana.akul1327@gmail.com",
-  phone: "+91 80191 022440",
-  phoneHref: "tel:+9180191022440",
+  email: "contact@auditspherre.com",
   address:
     "B-607 Koldongri CHS, Sahar Road, Parsiwada, Near Solitaire Hotel, Andheri East, Mumbai, Maharashtra 40009",
   street: "B-607 Koldongri CHS, Sahar Road, Parsiwada, Near Solitaire Hotel, Andheri East",

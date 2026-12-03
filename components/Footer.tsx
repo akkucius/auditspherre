@@ -31,7 +31,6 @@ export default function Footer() {
             <div className="label">Contact</div>
             <span className="f-text">{CONTACT.persons}</span>
             <a href={`mailto:${CONTACT.email}`} className="f-link" style={{ wordBreak: "break-all" }}>{CONTACT.email}</a>
-            <a href={CONTACT.phoneHref} className="f-link">{CONTACT.phone}</a>
           </div>
           <div className="stack gap-12">
             <div className="label">Office</div>

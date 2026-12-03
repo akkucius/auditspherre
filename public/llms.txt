@@ -11,7 +11,7 @@ Tagline: Trust through compliance. Led by two CISA-qualified partners, Archana A
 - [Services](https://auditspherre.com/services): System Audits; IT Infrastructure & Data Centre Audits; Regulatory Compliance & Risk Assessment
 - [Leadership](https://auditspherre.com/leadership): Partners Archana Akul (CISA) and Mukesh Akul (CISA)
 - [Approach](https://auditspherre.com/approach): Six-step audit methodology
-- [Contact](https://auditspherre.com/contact): Email, phone and office address
+- [Contact](https://auditspherre.com/contact): Email and office address
 
 ## Services
 
@@ -31,6 +31,5 @@ Tagline: Trust through compliance. Led by two CISA-qualified partners, Archana A
 ## Contact
 
 - Contact: Archana Akul / Mukesh Akul
-- Email: archana.akul1327@gmail.com
-- Phone: +91 80191 022440
+- Email: contact@auditspherre.com
 - Office: B-607 Koldongri CHS, Sahar Road, Parsiwada, Near Solitaire Hotel, Andheri East, Mumbai, Maharashtra 40009, India
