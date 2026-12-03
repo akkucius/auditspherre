@@ -9,7 +9,7 @@ export const metadata: Metadata = pageMeta({
   absoluteTitle: true,
   path: "/",
   description:
-    "Auditspherre is a system audit firm empanelled with NSE, BSE, NCDEX, MSE and MCX, specialising in IT risk assessments, cyber security assurance and SEBI regulatory compliance for Indian market participants.",
+    "Mumbai system audit firm empanelled with NSE, BSE, NCDEX, MSE and MCX. IT risk, cyber security and SEBI compliance audits led by CISA-qualified partners.",
   keywords: [
     "system audit", "SEBI system audit", "stock broker system audit", "cyber security audit", "IT audit Mumbai",
     "NSE empanelled auditor", "BSE system audit", "MCX system audit", "NCDEX audit", "CISA auditor",

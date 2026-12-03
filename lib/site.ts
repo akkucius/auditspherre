@@ -6,6 +6,8 @@ export const SITE_TAGLINE = "Trust through compliance";
 export const SITE_DESCRIPTION =
   "Auditspherre is a system audit firm empanelled with NSE, BSE, NCDEX, MSE and MCX, specialising in IT risk assessments, cyber security assurance and SEBI regulatory compliance for Indian market participants.";
 
+const SHARE_IMAGE_ALT = "Auditspherre — Trust through compliance";
+
 export const NAV_LINKS = [
   { href: "/about", label: "About" },
   { href: "/services", label: "Services" },
@@ -36,7 +38,20 @@ export function pageMeta(opts: {
     description: opts.description,
     keywords: opts.keywords,
     alternates: { canonical: url, languages: { "en-IN": url } },
-    openGraph: { type: "website", siteName: SITE_NAME, locale: "en_IN", title: fullTitle, description: opts.description, url },
-    twitter: { card: "summary_large_image", title: fullTitle, description: opts.description },
+    openGraph: {
+      type: "website",
+      siteName: SITE_NAME,
+      locale: "en_IN",
+      title: fullTitle,
+      description: opts.description,
+      url,
+      images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: SHARE_IMAGE_ALT }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: fullTitle,
+      description: opts.description,
+      images: [{ url: "/twitter-image.png", alt: SHARE_IMAGE_ALT }],
+    },
   };
 }
