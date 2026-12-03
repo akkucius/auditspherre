@@ -6,7 +6,7 @@ import { breadcrumbSchema } from "@/lib/schema";
 import { SITE_URL, pageMeta } from "@/lib/site";
 
 export const metadata: Metadata = pageMeta({
-  title: "Leadership — CISA-Qualified Partners",
+  title: "Leadership: CISA-Qualified Partners",
   path: "/leadership",
   description:
     "Auditspherre is led by Archana Akul and Mukesh Akul, both Certified Information Systems Auditors (CISA) focused on system audits, IT governance and assurance.",
@@ -70,7 +70,7 @@ export default function LeadershipPage() {
 
       <CtaBand
         heading="Speak directly with a partner."
-        body="Every engagement is led by Archana or Mukesh — from scoping through to remediation review."
+        body="Every engagement is led by Archana or Mukesh, from scoping through to remediation review."
       />
     </>
   );

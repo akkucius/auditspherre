@@ -6,7 +6,7 @@ import { breadcrumbSchema } from "@/lib/schema";
 import { pageMeta } from "@/lib/site";
 
 export const metadata: Metadata = pageMeta({
-  title: "About — Exchange-Empanelled System Audit Firm, Mumbai",
+  title: "About: Exchange-Empanelled System Audit Firm, Mumbai",
   path: "/about",
   description:
     "Auditspherre is a professional audit firm in Mumbai, empanelled with NSE, BSE, NCDEX, MSE and MCX, helping financial market entities maintain secure and compliant technology.",
@@ -88,7 +88,7 @@ export default function AboutPage() {
           <h2 className="h2" style={{ fontSize: "clamp(34px, 5vw, 64px)" }}>Effective auditing goes beyond identifying gaps.</h2>
           <p className="lead" style={{ maxWidth: 720 }}>
             It is about helping organisations build secure, resilient and compliant technology environments. We strive
-            to be a reliable audit partner — supporting clients in strengthening their systems, improving internal
+            to be a reliable audit partner, supporting clients in strengthening their systems, improving internal
             controls and meeting evolving regulatory expectations.
           </p>
         </div>

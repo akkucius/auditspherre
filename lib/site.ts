@@ -6,7 +6,7 @@ export const SITE_TAGLINE = "Trust through compliance";
 export const SITE_DESCRIPTION =
   "Auditspherre is a system audit firm empanelled with NSE, BSE, NCDEX, MSE and MCX, specialising in IT risk assessments, cyber security assurance and SEBI regulatory compliance for Indian market participants.";
 
-const SHARE_IMAGE_ALT = "Auditspherre — Trust through compliance";
+const SHARE_IMAGE_ALT = "Auditspherre | Trust through compliance";
 
 export const NAV_LINKS = [
   { href: "/about", label: "About" },

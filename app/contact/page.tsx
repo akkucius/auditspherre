@@ -6,7 +6,7 @@ import { breadcrumbSchema } from "@/lib/schema";
 import { pageMeta } from "@/lib/site";
 
 export const metadata: Metadata = pageMeta({
-  title: "Contact — System Audit Firm, Andheri East, Mumbai",
+  title: "Contact: System Audit Firm, Andheri East, Mumbai",
   path: "/contact",
   description:
     "Contact Auditspherre for system audits, cyber security assurance and regulatory compliance. Office in Andheri East, Mumbai.",

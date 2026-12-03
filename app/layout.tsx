@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({ subsets: ["latin"], variable: "--font-geist-mono"
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Auditspherre — System Audit, Cyber Security Assurance & Regulatory Compliance",
+    default: "Auditspherre | System Audit, Cyber Security Assurance & Regulatory Compliance",
     template: `%s | ${SITE_NAME}`,
   },
   description: SITE_DESCRIPTION,
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     siteName: SITE_NAME,
     locale: "en_IN",
     url: SITE_URL,
-    title: "Auditspherre — Trust through compliance",
+    title: "Auditspherre | Trust through compliance",
     description: SITE_DESCRIPTION,
   },
   twitter: { card: "summary_large_image" },

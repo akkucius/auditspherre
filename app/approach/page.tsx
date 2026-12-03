@@ -6,7 +6,7 @@ import { breadcrumbSchema } from "@/lib/schema";
 import { SITE_URL, pageMeta } from "@/lib/site";
 
 export const metadata: Metadata = pageMeta({
-  title: "Our Audit Approach — 6-Step Methodology",
+  title: "Our Audit Approach: 6-Step Methodology",
   path: "/approach",
   description:
     "A structured six-step audit methodology: understanding the environment, risk assessment, planning, execution, reporting and remediation review.",
@@ -32,7 +32,7 @@ export default function ApproachPage() {
           <div className="eyebrow">Our approach</div>
           <h1 className="h1">A structured, systematic audit methodology.</h1>
           <p className="lead">
-            Six stages that ensure comprehensive coverage and consistent quality of deliverables — from first
+            Six stages that ensure comprehensive coverage and consistent quality of deliverables, from first
             conversation to closure of observations.
           </p>
         </div>

@@ -23,7 +23,7 @@ export default function ContactForm() {
     setStatus("sending");
 
     const body = `Name: ${data.name}\nOrganisation: ${data.org}\nEmail: ${data.email}\nPhone: ${data.phone}\nService: ${data.service}\n\n${data.message}`;
-    const link = `mailto:${CONTACT.email}?subject=${encodeURIComponent(`Audit enquiry — ${data.org || data.name}`)}&body=${encodeURIComponent(body)}`;
+    const link = `mailto:${CONTACT.email}?subject=${encodeURIComponent(`Audit enquiry: ${data.org || data.name}`)}&body=${encodeURIComponent(body)}`;
 
     try {
       const res = await fetch("/api/contact", {
@@ -44,7 +44,7 @@ export default function ContactForm() {
   if (status === "sent" || status === "fallback") {
     return (
       <div className="form-done" role="status">
-        <h2>{status === "sent" ? "Thank you — we’ve received your enquiry." : "Your email is ready to send."}</h2>
+        <h2>{status === "sent" ? "Thank you, we’ve received your enquiry." : "Your email is ready to send."}</h2>
         <p className="form-note">
           {status === "sent"
             ? "One of our partners will get back to you shortly."

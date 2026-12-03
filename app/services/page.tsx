@@ -6,7 +6,7 @@ import { breadcrumbSchema } from "@/lib/schema";
 import { SITE_URL, pageMeta } from "@/lib/site";
 
 export const metadata: Metadata = pageMeta({
-  title: "Services — System Audits, Data Centre Audits & SEBI Compliance",
+  title: "Services: System Audits, Data Centre Audits & SEBI Compliance",
   path: "/services",
   description:
     "Half-yearly and annual system audits, ITGC reviews, BCP/DR reviews, data centre and network audits, and SEBI and exchange circular compliance assessments.",
@@ -44,7 +44,7 @@ export default function ServicesPage() {
           <div className="eyebrow">Core services</div>
           <h1 className="h1">Technology assurance, end to end.</h1>
           <p className="lead">
-            Three practice areas covering your systems, your infrastructure and your regulatory obligations — aligned
+            Three practice areas covering your systems, your infrastructure and your regulatory obligations, aligned
             with SEBI guidelines and exchange requirements.
           </p>
           <nav aria-label="Service areas" style={{ display: "flex", flexWrap: "wrap", gap: 10, paddingTop: 8 }}>
@@ -78,7 +78,7 @@ export default function ServicesPage() {
 
       <CtaBand
         heading="Not sure which audit you need?"
-        body="Share your entity type and exchange memberships — we’ll help you scope the right engagement."
+        body="Share your entity type and exchange memberships and we’ll help you scope the right engagement."
       />
     </>
   );

@@ -5,7 +5,7 @@ import { EXCHANGES, SERVICES, STEPS, WHY_CHOOSE, pad2 } from "@/lib/content";
 import { pageMeta } from "@/lib/site";
 
 export const metadata: Metadata = pageMeta({
-  title: "Auditspherre — System Audit, Cyber Security Assurance & Regulatory Compliance",
+  title: "Auditspherre | System Audit, Cyber Security Assurance & Regulatory Compliance",
   absoluteTitle: true,
   path: "/",
   description:
@@ -77,7 +77,7 @@ export default function HomePage() {
               <h2 className="h2">Strengthening technology. Securing operations. Ensuring compliance.</h2>
             </div>
             <p className="body">
-              Technology assurance, information security and regulatory audits — aligned with SEBI guidelines and exchange requirements.
+              Technology assurance, information security and regulatory audits, aligned with SEBI guidelines and exchange requirements.
             </p>
           </div>
           <div className="grid-auto">
@@ -119,7 +119,7 @@ export default function HomePage() {
             <div className="eyebrow">Why Auditspherre</div>
             <h2 className="h2">Specialists in financial market audits.</h2>
             <p className="body" style={{ maxWidth: 440 }}>
-              Effective auditing goes beyond identifying gaps — it helps organisations build secure, resilient and compliant technology environments.
+              Effective auditing goes beyond identifying gaps. It helps organisations build secure, resilient and compliant technology environments.
             </p>
           </div>
           <ol className="rows" style={{ margin: 0, padding: 0, listStyle: "none" }}>

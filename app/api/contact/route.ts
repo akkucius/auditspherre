@@ -43,7 +43,7 @@ export async function POST(req: Request) {
       from: process.env.CONTACT_FROM || "Auditspherre Website <onboarding@resend.dev>",
       to: [process.env.CONTACT_TO || "contact@auditspherre.com"],
       reply_to: email,
-      subject: `Audit enquiry — ${org || name}`,
+      subject: `Audit enquiry: ${org || name}`,
       text,
     }),
   });
