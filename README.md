@@ -28,7 +28,7 @@ npm run dev                  # http://localhost:3000
 1. Push this folder to a GitHub repository.
 2. In Vercel: **Add New → Project → Import** the repo. Framework is auto-detected as Next.js.
 3. Add environment variables (Project → Settings → Environment Variables):
-   - `NEXT_PUBLIC_SITE_URL` — e.g. `https://auditspherre.com`
+   - `NEXT_PUBLIC_SITE_URL` — e.g. `https://www.auditspherre.com`
    - `RESEND_API_KEY` — from https://resend.com (optional; without it the form opens the visitor's email app)
    - `CONTACT_TO` — inbox that receives enquiries
    - `CONTACT_FROM` — sender on a domain verified in Resend

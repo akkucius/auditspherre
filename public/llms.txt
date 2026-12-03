@@ -6,12 +6,12 @@ Tagline: Trust through compliance. Led by two CISA-qualified partners, Archana A
 
 ## Pages
 
-- [Home](https://auditspherre.com/): Overview, exchange empanelments, core services, approach and why choose Auditspherre
-- [About](https://auditspherre.com/about): Company profile, exchange empanelments, vision, mission and commitment
-- [Services](https://auditspherre.com/services): System Audits; IT Infrastructure & Data Centre Audits; Regulatory Compliance & Risk Assessment
-- [Leadership](https://auditspherre.com/leadership): Partners Archana Akul (CISA) and Mukesh Akul (CISA)
-- [Approach](https://auditspherre.com/approach): Six-step audit methodology
-- [Contact](https://auditspherre.com/contact): Email and office address
+- [Home](https://www.auditspherre.com/): Overview, exchange empanelments, core services, approach and why choose Auditspherre
+- [About](https://www.auditspherre.com/about): Company profile, exchange empanelments, vision, mission and commitment
+- [Services](https://www.auditspherre.com/services): System Audits; IT Infrastructure & Data Centre Audits; Regulatory Compliance & Risk Assessment
+- [Leadership](https://www.auditspherre.com/leadership): Partners Archana Akul (CISA) and Mukesh Akul (CISA)
+- [Approach](https://www.auditspherre.com/approach): Six-step audit methodology
+- [Contact](https://www.auditspherre.com/contact): Email and office address
 
 ## Services
 

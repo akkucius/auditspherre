@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://auditspherre.com").replace(/\/$/, "");
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.auditspherre.com").replace(/\/$/, "");
 export const SITE_NAME = "Auditspherre";
 export const SITE_TAGLINE = "Trust through compliance";
 export const SITE_DESCRIPTION =
