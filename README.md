@@ -1,45 +1,109 @@
-# Auditspherre: Corporate Website
+# Auditspherre website
 
-Next.js 15 (App Router, TypeScript) site for Auditspherre. Static pages with a serverless contact endpoint, ready for Vercel.
+Corporate website for **Auditspherre**, a Mumbai system audit firm empanelled with NSE, BSE, NCDEX, MSE and MCX.
+
+- **Live:** https://www.auditspherre.com (the address without www redirects here)
+- **Stack:** Next.js 15 (App Router), React 19, TypeScript, plain CSS
+- **Hosting:** Vercel, deployed automatically from `main`
+- **Contact form email:** Resend
 
 ## Pages
 
-| Route         | File                         |
-| ------------- | ---------------------------- |
-| `/`           | `app/page.tsx`               |
-| `/about`      | `app/about/page.tsx`         |
-| `/services`   | `app/services/page.tsx`      |
-| `/leadership` | `app/leadership/page.tsx`    |
-| `/approach`   | `app/approach/page.tsx`      |
-| `/contact`    | `app/contact/page.tsx`       |
+| Route         | File                      |
+| ------------- | ------------------------- |
+| `/`           | `app/page.tsx`            |
+| `/about`      | `app/about/page.tsx`      |
+| `/services`   | `app/services/page.tsx`   |
+| `/leadership` | `app/leadership/page.tsx` |
+| `/approach`   | `app/approach/page.tsx`   |
+| `/contact`    | `app/contact/page.tsx`    |
 
-Shared UI lives in `components/` (Nav, Footer, Logo, CtaBand). All copy and data (services, steps, partners, contact details) is in `lib/content.ts`; edit there to update every page.
+## Project layout
+
+```
+app/                  Pages, layout, global CSS, SEO routes and images
+  api/contact/        Contact form endpoint (sends email through Resend)
+  contact/            Contact page and the form component
+  globals.css         All styles (colours and fonts are CSS variables at the top)
+  sitemap.ts, robots.ts, manifest.ts
+  icon.svg, apple-icon.png, opengraph-image.png, twitter-image.png
+components/           Nav, Footer, Logo, CtaBand, JsonLd, GoogleAnalytics
+lib/
+  content.ts          All site copy and data: contact details, exchanges, services, steps, partners
+  site.ts             Site URL, name, nav links, sitemap routes, pageMeta() helper
+  schema.ts           Structured data (JSON-LD) for Google
+public/
+  llms.txt            Plain-text summary of the site for AI assistants
+  icon-512.png
+```
+
+### Editing content
+
+Most text changes belong in `lib/content.ts`. Change it once and every page that uses it updates.
+
+If you change contact details, services or partners, also update `public/llms.txt`, which is written by hand.
 
 ## Run locally
 
+Needs Node.js 18.18 or newer.
+
 ```bash
 npm install
-cp .env.example .env.local   # then fill in values
+cp .env.example .env.local   # then fill in the values
 npm run dev                  # http://localhost:3000
 ```
 
-## Deploy to Vercel
+Check a production build before pushing:
 
-1. Push this folder to a GitHub repository.
-2. In Vercel: **Add New → Project → Import** the repo. Framework is auto-detected as Next.js.
-3. Add environment variables (Project → Settings → Environment Variables):
-   - `NEXT_PUBLIC_SITE_URL`: e.g. `https://www.auditspherre.com`
-   - `RESEND_API_KEY`: from https://resend.com (optional; without it the form opens the visitor's email app)
-   - `CONTACT_TO`: inbox that receives enquiries
-   - `CONTACT_FROM`: sender on a domain verified in Resend
-4. Add your custom domain under Project → Settings → Domains.
+```bash
+npm run build
+```
+
+## Environment variables
+
+Set these in Vercel under Project → Settings → Environment Variables, and in `.env.local` for local work. Redeploy after changing them.
+
+| Variable                   | Type in Vercel | Purpose |
+| -------------------------- | -------------- | ------- |
+| `NEXT_PUBLIC_SITE_URL`     | Config         | `https://www.auditspherre.com`. Used for canonical URLs, the sitemap and share links |
+| `RESEND_API_KEY`           | Secret         | Resend API key with sending access |
+| `CONTACT_TO`               | Config         | Inbox that receives enquiries (`contact@auditspherre.com`) |
+| `CONTACT_FROM`             | Config         | Sender on the verified domain, e.g. `Auditspherre <noreply@auditspherre.com>` |
+| `NEXT_PUBLIC_GA_ID`        | Config         | Optional. Google Analytics 4 measurement ID (`G-...`). Analytics only loads when set |
+| `GOOGLE_SITE_VERIFICATION` | Config         | Optional. Search Console HTML tag code, if not verifying through DNS |
+| `BING_SITE_VERIFICATION`   | Config         | Optional. Bing Webmaster Tools code |
+
+Never commit real keys. `.env.local` is ignored by Git.
+
+## Contact form
+
+The form posts to `/api/contact`, which sends the enquiry through Resend with the visitor's email as the reply-to address. If sending fails, or `RESEND_API_KEY` is missing, the form opens the visitor's own email app with the enquiry filled in.
+
+Resend sends from `auditspherre.com`, which is verified with DNS records on the `send` subdomain and `resend._domainkey` in GoDaddy.
+
+## Deployment
+
+Every push to `main` deploys to production on Vercel. Other branches get preview deployments.
+
+DNS is managed in GoDaddy:
+
+| Record              | Points to |
+| ------------------- | --------- |
+| `A @`               | Vercel (`216.198.79.1`) |
+| `CNAME www`         | Vercel (`...vercel-dns-017.com`) |
+| MX, SPF, DKIM       | GoDaddy email. Do not change |
+| `send`, `resend._domainkey` | Resend. Do not change |
 
 ## SEO
 
-- Per-page `metadata` (title, description, keywords, canonical, Open Graph, Twitter)
-- JSON-LD: Organization/ProfessionalService (layout), BreadcrumbList, Service, Person, HowTo
-- `app/sitemap.ts` → `/sitemap.xml`, `app/robots.ts` → `/robots.txt`, `app/manifest.ts` → `/manifest.webmanifest`
-- `public/llms.txt`: plain-text summary for AI assistants
-- Icons: `app/icon.svg`, `app/apple-icon.png`; social image: `app/opengraph-image.png`
+- Each page sets its own title, description, canonical URL and share image through `pageMeta()` in `lib/site.ts`
+- Structured data for Google: organisation, website, breadcrumbs, services, people and methodology
+- `/sitemap.xml`, `/robots.txt` and `/manifest.webmanifest` are generated from `app/`
+- Share image: `app/opengraph-image.png` (1200 × 630)
 
-After launch, submit `https://<your-domain>/sitemap.xml` in Google Search Console and Bing Webmaster Tools.
+When adding a page, add it to `ROUTES` in `lib/site.ts` so it appears in the sitemap, and to `NAV_LINKS` if it belongs in the menu.
+
+## Branches
+
+- `main`: the live site
+- `old-main`: the previous site (Pages Router build with the v1, v2 and v3 design previews), kept for reference
