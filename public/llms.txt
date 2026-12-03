@@ -1,0 +1,36 @@
+# Auditspherre
+
+> Auditspherre is a professional audit firm in Mumbai, India, specialising in System Audits, IT Risk Assessments, Cyber Security Assurance and Regulatory Compliance for entities in the Indian securities and commodities markets. It is empanelled with all five major Indian exchanges: NSE, BSE, NCDEX, MSE and MCX.
+
+Tagline: Trust through compliance. Led by two CISA-qualified partners, Archana Akul and Mukesh Akul.
+
+## Pages
+
+- [Home](https://auditspherre.com/): Overview, exchange empanelments, core services, approach and why choose Auditspherre
+- [About](https://auditspherre.com/about): Company profile, exchange empanelments, vision, mission and commitment
+- [Services](https://auditspherre.com/services): System Audits; IT Infrastructure & Data Centre Audits; Regulatory Compliance & Risk Assessment
+- [Leadership](https://auditspherre.com/leadership): Partners Archana Akul (CISA) and Mukesh Akul (CISA)
+- [Approach](https://auditspherre.com/approach): Six-step audit methodology
+- [Contact](https://auditspherre.com/contact): Email, phone and office address
+
+## Services
+
+- System Audits: half-yearly and annual system audits; IT infrastructure and network security audits; IT General Controls (ITGC) review; application and database security reviews; access management and privileged user reviews; BCP and DR reviews
+- IT Infrastructure & Data Centre Audits: data centre security; server and network configuration; backup and recovery; physical and environmental security; monitoring and logging
+- Regulatory Compliance & Risk Assessment: SEBI guidelines and exchange circulars; regulatory compliance assessments; technology risk management; internal IT controls; audit documentation and reporting
+
+## Methodology
+
+1. Understanding the environment
+2. Risk assessment
+3. Audit planning
+4. Audit execution
+5. Observation and reporting
+6. Remediation review
+
+## Contact
+
+- Contact: Archana Akul / Mukesh Akul
+- Email: archana.akul1327@gmail.com
+- Phone: +91 80191 022440
+- Office: B-607 Koldongri CHS, Sahar Road, Parsiwada, Near Solitaire Hotel, Andheri East, Mumbai, Maharashtra 40009, India
