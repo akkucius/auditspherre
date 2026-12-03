@@ -2,11 +2,11 @@ export const CONTACT = {
   persons: "Archana Akul / Mukesh Akul",
   email: "contact@auditspherre.com",
   address:
-    "B-607 Koldongri CHS, Sahar Road, Parsiwada, Near Solitaire Hotel, Andheri East, Mumbai, Maharashtra 40009",
+    "B-607 Koldongri CHS, Sahar Road, Parsiwada, Near Solitaire Hotel, Andheri East, Mumbai, Maharashtra 400099",
   street: "B-607 Koldongri CHS, Sahar Road, Parsiwada, Near Solitaire Hotel, Andheri East",
   city: "Mumbai",
   region: "Maharashtra",
-  postalCode: "40009",
+  postalCode: "400099",
   mapsUrl:
     "https://www.google.com/maps/search/?api=1&query=Koldongri+CHS+Sahar+Road+Andheri+East+Mumbai",
 };
