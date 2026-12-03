@@ -6,9 +6,9 @@ import { CONTACT } from "@/lib/content";
 type Status = "idle" | "sending" | "sent" | "fallback";
 
 const SERVICES = [
-  "System Audit (half-yearly / annual)",
-  "IT Infrastructure & Data Centre Audit",
-  "Regulatory Compliance & Risk Assessment",
+  "System Audit",
+  "IT Infra & Data Centre Audit",
+  "Compliance & Risk Review",
   "Not sure yet",
 ];
 
