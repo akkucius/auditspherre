@@ -144,6 +144,11 @@ h1, h2, h3, p { margin: 0; }
 .footer .label { color: var(--muted); }
 .footer a.f-link { color: var(--pale); text-decoration: none; font-size: 15px; }
 .footer a.f-link:hover { color: #fff; }
+@media (max-width: 919px) {
+  .footer .stack.gap-12 { --gap: 4px; }
+  .footer .stack.gap-12 > .label { margin-bottom: 4px; }
+  .footer a.f-link { display: block; padding-block: 10px; }
+}
 .footer .f-text { font-size: 15px; line-height: 1.6; }
 .footer-bottom { margin-top: 64px; padding-top: 24px; border-top: 1px solid rgba(216, 230, 232, 0.14); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13px; color: var(--muted); }
 
