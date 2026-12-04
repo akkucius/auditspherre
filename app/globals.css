@@ -228,6 +228,8 @@ h1, h2, h3, p { margin: 0; }
 .avatar { width: 88px; height: 88px; flex: none; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 30px; font-weight: 700; letter-spacing: -0.02em; }
 .avatar--rose { background: var(--rose); color: var(--aubergine); }
 .avatar--pale { background: var(--pale); color: var(--ink); }
+.avatar--photo { width: 120px; height: 120px; object-fit: cover; object-position: center 25%; background: var(--pale); box-shadow: 0 0 0 4px #fff, 0 8px 24px rgba(13, 30, 33, 0.12); }
+@media (max-width: 919px) { .avatar--photo { width: 96px; height: 96px; } }
 .partner h2 { font-size: 30px; font-weight: 700; letter-spacing: -0.03em; line-height: 1.1; }
 .partner .role { font-family: var(--font-mono); font-size: 13px; letter-spacing: 0.08em; color: var(--ink-2); }
 .partner li { padding: 14px 0; border-top: 1px solid rgba(13, 30, 33, 0.1); font-size: 17px; line-height: 1.45; }

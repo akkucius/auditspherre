@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import CtaBand from "@/components/CtaBand";
 import JsonLd from "@/components/JsonLd";
 import { PARTNERS } from "@/lib/content";
@@ -19,6 +20,7 @@ const peopleSchema = {
     "@type": "Person",
     name: p.name,
     jobTitle: "Partner",
+    ...(p.photo ? { image: `${SITE_URL}${p.photo}` } : {}),
     hasCredential: { "@type": "EducationalOccupationalCredential", name: "Certified Information Systems Auditor (CISA)" },
     worksFor: { "@id": `${SITE_URL}/#org` },
     knowsAbout: p.focus.slice(1),
@@ -45,7 +47,18 @@ export default function LeadershipPage() {
             {PARTNERS.map((p) => (
               <article key={p.name} className="glass partner">
                 <div className="partner-head">
-                  <div className={`avatar avatar--${p.tone}`} aria-hidden="true">{p.initials}</div>
+                  {p.photo ? (
+                    <Image
+                      src={p.photo}
+                      alt={`${p.name}, Partner and CISA at Auditspherre`}
+                      width={240}
+                      height={240}
+                      sizes="120px"
+                      className="avatar avatar--photo"
+                    />
+                  ) : (
+                    <div className={`avatar avatar--${p.tone}`} aria-hidden="true">{p.initials}</div>
+                  )}
                   <div className="stack" style={{ gap: 6 }}>
                     <h2>{p.name}</h2>
                     <span className="role">PARTNER · CISA</span>

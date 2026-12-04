@@ -112,11 +112,19 @@ export const MISSION = [
   "Build long-term relationships through integrity, transparency and technical expertise.",
 ];
 
-export const PARTNERS = [
+// photo: path under public/, e.g. "/images/leadership/archana-akul.jpg". Leave "" to show initials instead.
+export const PARTNERS: {
+  initials: string;
+  name: string;
+  photo: string;
+  tone: "rose" | "pale";
+  focus: string[];
+}[] = [
   {
     initials: "AA",
     name: "Archana Akul",
-    tone: "rose" as const,
+    photo: "",
+    tone: "rose",
     focus: [
       "Certified Information Systems Auditor (CISA)",
       "System audits and IT assurance",
@@ -127,7 +135,8 @@ export const PARTNERS = [
   {
     initials: "MA",
     name: "Mukesh Akul",
-    tone: "pale" as const,
+    photo: "",
+    tone: "pale",
     focus: [
       "Certified Information Systems Auditor (CISA)",
       "Information systems auditing",
